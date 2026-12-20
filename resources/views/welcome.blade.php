@@ -3,6 +3,16 @@
 
 <head>
     <h1>Workshop #HTML-FORM</h1>
+    <link rel="stylesheet" href="../../public/asset/mystyle.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+    </style>
 </head>
 
 <body>
